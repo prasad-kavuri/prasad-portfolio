@@ -28,11 +28,13 @@
       "name": "Zip",
       "position": "Head of AI Platform & Agentic Solutions",
       "startDate": "2026-07-01",
-      "summary": "Leading the strategy, architecture, and development of Zip's enterprise AI platform on Google Cloud and the Gemini Enterprise Agent Platform, for internal business workflows and customer-facing agent experiences. Remit spans reusable agent capabilities, a governed agent-building experience, secure enterprise integration, model selection, evaluation, observability, and AI FinOps, plus the roadmap for payment and support agents with policy controls and human oversight for consequential actions, in a regulated financial-services environment.",
+      "summary": "Leading the strategy, architecture, and development of Zip's enterprise AI platform on Google Cloud and the Gemini Enterprise Agent Platform, for internal business workflows and customer-facing agent experiences. Remit spans GEAP integration with Zip-owned AI capabilities, a governed Agent Builder, agent identity and governed tool access, secure enterprise integration, model selection, evaluation, observability, and AI FinOps, plus the roadmap for payment and support agents with policy controls and human oversight for consequential actions, in a regulated financial-services environment.",
       "highlights": [
-        "Leading the strategy, architecture, and development of Zip's enterprise AI platform on Google Cloud and the Gemini Enterprise Agent Platform, supporting internal business workflows and customer-facing agent experiences.",
+        "Leading the strategy, architecture, and development of Zip's enterprise AI platform on Google Cloud and the Gemini Enterprise Agent Platform (GEAP), supporting employee and customer-facing agent experiences.",
+        "Leading the technical integration of GEAP with Zip-owned AI capabilities as part of Zip's strategic engagement with Google Cloud, supporting multi-model access, agent execution, and cross-cloud interoperability.",
         "Building reusable platform foundations for agent orchestration, enterprise knowledge and tool integration, model selection, evaluation, observability, and AI FinOps.",
-        "Developing a governed agent-building experience that connects specification, planning, implementation, and sandbox validation through reusable capabilities and patterns.",
+        "Building a governed Agent Builder platform that lets technical and non-technical teams turn business requirements into agentic solutions, connecting specification, planning, implementation, and sandbox validation through reusable capabilities and patterns.",
+        "Establishing foundations for agent identity, governed tool access, data protection, guardrails, human oversight, and lifecycle management.",
         "Defining the roadmap for customer-facing payment and support agents that combine deterministic business rules with model reasoning, authorization, human oversight, and controlled execution of consequential actions.",
         "Partnering across Engineering, Product, Data, Risk, and Security to align platform delivery, adoption, and specialist engineering capabilities in a regulated financial-services environment."
       ]

@@ -1,0 +1,21 @@
+run_id: 2026-12-02-self-heal-dependency-security
+date: 2026-12-02
+skill: self-heal
+profile: testing
+failure_type: audit-and-build
+root_cause: Outdated dependency versions triggered security findings and a Next.js build security stop.
+files_changed: [package.json, package-lock.json]
+remediation:
+  - Pin Next.js and eslint-config-next to 16.4.6, retaining the existing minor series.
+  - Update cross-spawn, ws, hono, and @hono/node-server within existing dependency ranges.
+  - Move the existing minimatch override to patched 11.0.10; its Node requirements support CI Node 24.
+checks_passed: [typecheck, lint, coverage, production-build, dependency-audit]
+test_files_passed: 144
+tests_passed: 1494
+audit_vulnerabilities: 0
+browser_checks:
+  projects: [chromium, firefox, webkit, mobile]
+  passed: 202
+  skipped: 2
+  failed: 0
+notes: No new security exceptions or application security configuration changes. Existing lint warnings remain.

@@ -79,7 +79,7 @@ const currentRole = {
   title: 'Head of AI Platform & Agentic Solutions',
   company: 'Zip',
   period: 'July 2026 - Present',
-  summary: 'Leading the strategy, architecture, and development of Zip\'s enterprise AI platform on Google Cloud and the Gemini Enterprise Agent Platform, for internal business workflows and customer-facing agent experiences. Remit spans reusable agent capabilities, a governed agent-building experience, secure enterprise integration, model selection, evaluation, observability, and AI FinOps, plus the roadmap for payment and support agents with policy controls and human oversight for consequential actions, in a regulated financial-services environment.',
+  summary: 'Leading the strategy, architecture, and development of Zip\'s enterprise AI platform on Google Cloud and the Gemini Enterprise Agent Platform, for internal business workflows and customer-facing agent experiences. Remit spans GEAP integration with Zip-owned AI capabilities, a governed Agent Builder, agent identity and governed tool access, secure enterprise integration, model selection, evaluation, observability, and AI FinOps, plus the roadmap for payment and support agents with policy controls and human oversight for consequential actions, in a regulated financial-services environment.',
 };
 
 const priorRoles = [
